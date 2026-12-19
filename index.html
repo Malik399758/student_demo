@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <!-- User Icon -->
+        <div class="user-icon">
+            <svg viewBox="0 0 64 64">
+                <circle cx="32" cy="32" r="32" fill="black"/>
+                <path d="M32 14c-7 0-11 5-11 13
+                0 5 2 9 5 11
+                -1 4-4 6-8 7
+                -5 2-8 5-8 11h44
+                c0-6-3-9-8-11
+                -4-1-7-3-8-7
+                3-2 5-6 5-11
+                0-8-4-13-11-13z"
+                fill="white"/>
+            </svg>
+        </div>
+
+        <h2>LOGIN PAGE</h2>
+
+        <!-- Login Form -->
+        <form id="loginForm">
+
+            <input
+                type="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <input
+                type="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <div class="forgot-password">
+                <a href="#">Forgot Password?</a>
+            </div>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        document.getElementById("loginForm")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Login Successful!");
+        });
+    </script>
+
+</body>
+</html>
